@@ -1,0 +1,352 @@
+[
+  {
+    "roleId": "ROLE-001",
+    "title": "Synthetic Role 1",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-002",
+    "title": "Synthetic Role 2",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-003",
+    "title": "Synthetic Role 3",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-004",
+    "title": "Synthetic Role 4",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-005",
+    "title": "Synthetic Role 5",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-006",
+    "title": "Synthetic Role 6",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-007",
+    "title": "Synthetic Role 7",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-008",
+    "title": "Synthetic Role 8",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-009",
+    "title": "Synthetic Role 9",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-010",
+    "title": "Synthetic Role 10",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-011",
+    "title": "Synthetic Role 11",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-012",
+    "title": "Synthetic Role 12",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-013",
+    "title": "Synthetic Role 13",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-014",
+    "title": "Synthetic Role 14",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-015",
+    "title": "Synthetic Role 15",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-016",
+    "title": "Synthetic Role 16",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-017",
+    "title": "Synthetic Role 17",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-018",
+    "title": "Synthetic Role 18",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-019",
+    "title": "Synthetic Role 19",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-020",
+    "title": "Synthetic Role 20",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-021",
+    "title": "Synthetic Role 21",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-022",
+    "title": "Synthetic Role 22",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-023",
+    "title": "Synthetic Role 23",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-024",
+    "title": "Synthetic Role 24",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-025",
+    "title": "Synthetic Role 25",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-026",
+    "title": "Synthetic Role 26",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-027",
+    "title": "Synthetic Role 27",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-028",
+    "title": "Synthetic Role 28",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-029",
+    "title": "Synthetic Role 29",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-030",
+    "title": "Synthetic Role 30",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-031",
+    "title": "Synthetic Role 31",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-032",
+    "title": "Synthetic Role 32",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-033",
+    "title": "Synthetic Role 33",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-034",
+    "title": "Synthetic Role 34",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-035",
+    "title": "Synthetic Role 35",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-036",
+    "title": "Synthetic Role 36",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-037",
+    "title": "Synthetic Role 37",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-038",
+    "title": "Synthetic Role 38",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-039",
+    "title": "Synthetic Role 39",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-040",
+    "title": "Synthetic Role 40",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-041",
+    "title": "Synthetic Role 41",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-042",
+    "title": "Synthetic Role 42",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-043",
+    "title": "Synthetic Role 43",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-044",
+    "title": "Synthetic Role 44",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-045",
+    "title": "Synthetic Role 45",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-046",
+    "title": "Synthetic Role 46",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-047",
+    "title": "Synthetic Role 47",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-048",
+    "title": "Synthetic Role 48",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-049",
+    "title": "Synthetic Role 49",
+    "requiredSkills": [
+      "Python"
+    ]
+  },
+  {
+    "roleId": "ROLE-050",
+    "title": "Synthetic Role 50",
+    "requiredSkills": [
+      "Python"
+    ]
+  }
+]

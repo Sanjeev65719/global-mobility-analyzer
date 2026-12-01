@@ -1,0 +1,8 @@
+import { http, HttpResponse } from 'msw'
+
+export const handlers = [
+  http.get('*/api/v1/health', () => HttpResponse.json({
+    status: 'healthy',
+    service: 'mock-global-mobility-api',
+  })),
+]
